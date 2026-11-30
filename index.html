@@ -1284,7 +1284,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="form-group"><label>Last Name</label><input type="text" name="last_name" placeholder="Mitchell" required /></div>
           </div>
           <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="sarah@email.com" required /></div>
-          <div class="form-group"><label>Phone</label><input type="tel" name="phone" placeholder="(508) 000-0000" /></div>
+          <div class="form-group"><label>Phone</label><input type="tel" name="phone" placeholder="(508) 000-0000" autocomplete="tel" inputmode="tel" required pattern="[0-9\(\)\+\.\-\s]{10,}" title="Please enter a phone number we can call or text (10 digits)." /></div>
           <div class="form-group"><label>Service Needed</label>
             <select name="service">
               <option value="">Select a service...</option>
