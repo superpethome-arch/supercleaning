@@ -4,7 +4,7 @@
   --red:#CE2C38;--red-dark:#A8212B;--red-light:#FAE8E9;--red-mid:#F5C6C9;
   --near-black:#0C0709;--dark-nav:#3F444B;
   --off-white:#F9F8F8;--white:#FFFFFF;
-  --gray-divider:#C6C6C6;--gray-text:#888888;--gray-100:#F1F0F0;
+  --gray-divider:#C6C6C6;--gray-text:#666666;--gray-100:#F1F0F0;
   --radius:12px;--shadow:0 4px 24px rgba(12,7,9,.08);--shadow-lg:0 12px 48px rgba(12,7,9,.14);
 }
 html{scroll-behavior:smooth}
@@ -76,8 +76,8 @@ nav.scrolled{padding:8px 24px;background:rgba(12,7,9,.97);backdrop-filter:blur(2
 .page-hero{background:linear-gradient(150deg,#0C0709 0%,#2a1013 45%,var(--red-dark) 85%,var(--red) 100%);padding:120px 24px 64px;text-align:center;position:relative;overflow:hidden}
 .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 80% 40%,rgba(206,44,56,.25) 0%,transparent 65%)}
 .page-hero-inner{max-width:760px;margin:0 auto;position:relative;z-index:1}
-.breadcrumb{font-size:13px;color:rgba(255,255,255,.5);margin-bottom:18px}
-.breadcrumb a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s}
+.breadcrumb{font-size:13px;color:rgba(255,255,255,.75);margin-bottom:18px}
+.breadcrumb a{color:rgba(255,255,255,.85);text-decoration:none;transition:color .2s}
 .breadcrumb a:hover{color:white}
 .breadcrumb span{margin:0 6px;opacity:.4}
 .page-hero h1{font-size:clamp(28px,4vw,46px);font-weight:800;color:white;line-height:1.15;margin-bottom:16px;letter-spacing:-.5px}
@@ -188,19 +188,19 @@ footer{background:var(--near-black);color:rgba(255,255,255,.72);padding:64px 24p
 .footer-logo-icon{width:40px;height:40px;border-radius:10px;overflow:hidden;background:white;box-shadow:0 2px 12px rgba(206,44,56,.35)}
 .footer-logo-icon img{width:100%;height:100%;object-fit:cover}
 .footer-logo strong{display:block;font-size:15px;font-weight:700;color:white}
-.footer-logo span{font-size:10px;color:rgba(255,255,255,.45);letter-spacing:.6px;text-transform:uppercase}
+.footer-logo span{font-size:10px;color:rgba(255,255,255,.6);letter-spacing:.6px;text-transform:uppercase}
 .footer-desc{font-size:14px;color:rgba(255,255,255,.5);line-height:1.7;margin-bottom:20px}
 .footer-social{display:flex;gap:12px}
 .footer-social a{width:36px;height:36px;background:rgba(255,255,255,.08);border-radius:8px;display:flex;align-items:center;justify-content:center;transition:background .2s;color:rgba(255,255,255,.7)}
 .footer-social a:hover{background:var(--red);color:white}
 .footer-social svg{width:16px;height:16px}
-.footer-col h5{font-size:12px;font-weight:700;color:rgba(255,255,255,.35);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
+.footer-col h5{font-size:12px;font-weight:700;color:rgba(255,255,255,.6);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
 .footer-col ul{list-style:none}
 .footer-col li{margin-bottom:10px}
 .footer-col a{color:rgba(255,255,255,.62);text-decoration:none;font-size:14px;transition:color .2s}
 .footer-col a:hover{color:white}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:rgba(255,255,255,.35);flex-wrap:wrap;gap:12px}
-.footer-bottom a{color:rgba(255,255,255,.4);text-decoration:none;transition:color .2s}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:rgba(255,255,255,.6);flex-wrap:wrap;gap:12px}
+.footer-bottom a{color:rgba(255,255,255,.6);text-decoration:none;transition:color .2s}
 .footer-bottom a:hover{color:rgba(255,255,255,.75)}
 .footer-bottom-links{display:flex;gap:20px}
 
