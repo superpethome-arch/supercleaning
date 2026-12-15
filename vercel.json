@@ -175,6 +175,16 @@
       "source": "/holiday-cleaning-cape-cod",
       "destination": "/holiday-cleaning",
       "permanent": true
+    },
+    {
+      "source": "/blog/house-cleaning-falmouth-ma",
+      "destination": "/falmouth-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cleaning-barnstable-yarmouth-cape-cod",
+      "destination": "/yarmouth-cleaning",
+      "permanent": true
     }
   ]
 }
