@@ -220,3 +220,11 @@ footer{background:var(--near-black);color:rgba(255,255,255,.72);padding:64px 24p
   .article-wrap{padding:32px 20px 60px}
   .footer-bottom{flex-direction:column;text-align:center}
 }
+
+/* foto real da equipe e avaliacao do Google nas paginas de servico */
+.foto-real{margin:28px 0}
+.foto-real img{display:block;width:100%;max-width:640px;height:auto;max-height:560px;object-fit:cover;border-radius:14px}
+.avaliacao{margin:28px 0 0;padding:20px 24px;background:white;border:1px solid #EEEDED;border-left:4px solid var(--red);border-radius:10px}
+.content-inner .avaliacao p{margin-bottom:8px;color:var(--near-black);font-weight:500}
+.avaliacao cite{font-style:normal;font-size:14px;color:#555}
+.avaliacao cite a{color:var(--red);text-decoration:underline}
