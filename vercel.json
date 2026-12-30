@@ -185,6 +185,21 @@
       "source": "/blog/cleaning-barnstable-yarmouth-cape-cod",
       "destination": "/yarmouth-cleaning",
       "permanent": true
+    },
+    {
+      "source": "/post-construction-cleaning-ma",
+      "destination": "/post-construction-cleaning-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/move-in-move-out-cleaning-cape-cod",
+      "destination": "/move-in-move-out-cleaning-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cleaning-cost-cape-cod-2026",
+      "destination": "/blog/cleaning-cost-cape-cod-2025",
+      "permanent": true
     }
   ]
 }

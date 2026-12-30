@@ -113,6 +113,8 @@ nav.scrolled{padding:8px 24px;background:rgba(12,7,9,.97);backdrop-filter:blur(2
 /* areas */
 .areas-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .area-chip{background:white;border:1px solid #EEEDED;border-radius:8px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--near-black)}
+a.area-chip{text-decoration:none}
+a.area-chip:hover{border-color:var(--red);color:var(--red)}
 
 /* FAQ */
 .faq-list{display:flex;flex-direction:column}
